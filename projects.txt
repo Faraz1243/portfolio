@@ -1,0 +1,36 @@
+AI Assisted Charting for Registered Nurses
+
+
+Associated with Xavor Corporation
+
+AI-Assisted Charting for Registered Nurses
+Built a mobile application designed to reduce the documentation burden on nurses during code scenarios — high-stakes, fast-moving emergencies where every second counts and manual charting often falls behind.
+The app captures clinical events through real-time speech recognition (OpenAI Whisper) and uses GPT-5 to transform raw spoken input into structured, accurate clinical documentation. Nurses can manage multiple patient profiles and export clean, formatted reports as PDFs for the medical record.
+Tech stack: Flutter (cross-platform mobile), OpenAI Whisper (automatic speech recognition), GPT-5 (clinical note generation), PDF report export.
+By letting nurses speak instead of type during critical moments, the tool keeps the focus where it belongs — on the patient — while preserving the documentation quality that care and compliance demand.
+
+Skills: Flutter, Large Language Models (LLM), +2 skills
+
+ElCommerciate – AI-Powered E-Commerce Platform (FreeLance)
+
+
+Associated with University of Engineering and Technology, Lahore
+
+Built ElCommerciate, an AI-powered e-commerce platform that enhances the online shopping experience through intelligent product discovery, personalized recommendations, and conversational customer assistance. Developed using LangGraph, FastAPI, MongoDB, and Large Language Models (LLMs), the platform enables users to interact naturally with an AI shopping assistant capable of understanding preferences, answering product-related queries, and guiding purchasing decisions. Leveraging graph-based workflow orchestration, contextual memory, and tool integrations, ElCommerciate delivers a seamless, scalable, and personalized shopping experience while showcasing the practical application of Generative AI in modern e-commerce solutions.
+
+Tech Stack: LangGraph, FastAPI, MongoDB, Python, LLMs, REST APIs, Vector Search, Retrieval-Augmented Generation (RAG), AI Agents.
+
+Skills: AI Agents, LangGraph, +3 skills
+
+Rawi — Hierarchical Multi-Agent AI System for TASI Stock Screening
+
+
+Associated with Rawa'a
+
+Built Rawi, a hierarchical multi-agent AI chatbot using LangGraph to enable structured financial reasoning and stock screening for the Saudi Stock Exchange (TASI).
+
+The system uses a supervisor-based architecture where multiple specialized agents collaborate to break down and analyze financial queries, perform stock screening logic, and generate investment insights. This approach enables more reliable and structured decision support compared to traditional single-agent chatbots.
+
+The project focuses on real-world financial AI system design, combining multi-agent orchestration, stateful workflows, and domain-specific screening logic for equity markets.
+
+Tech Stack: LangGraph, LLMs, Multi-Agent Systems, TASI Financial Data
